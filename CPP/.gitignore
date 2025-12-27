@@ -1,0 +1,21 @@
+# Build directories
+build/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Compiled libraries / objects
+*.a
+*.so
+*.dylib
+*.o
+*.obj
+
+# IDE / OS noise
+.vscode/
+.idea/
+.DS_Store
